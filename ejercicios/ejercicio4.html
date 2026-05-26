@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4 - Tipografía y colores</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/tarjetas.css">
+</head>
+<body>
+
+    <div class="tarjeta">
+        <h1 class="nombre">Facundo Brun</h1>
+        <p class="titulo">Estudiante de Programación Full Stack</p>
+        <p class="edad">28 años</p>
+        <p class="hobby">Me gusta la fotografía</p>
+    </div>
+
+    <div class="caja-reflexion">
+        <h2>💡 Reflexión del Ejercicio</h2>
+        
+        <div class="pregunta">
+            <strong>¿Qué ventajas tiene usar Google Fonts en lugar de depender solo de las fuentes del sistema?</strong>
+        </div>
+        <div class="respuesta">
+            La principal ventaja es la <strong>consistencia universal</strong>. Si usamos fuentes del sistema, dependemos de que el usuario tenga esa fuente instalada en su computadora. Con Google Fonts, nos aseguramos de que el diseño se vea exactamente igual para todos los usuarios sin importar su dispositivo, ya que el navegador descarga la fuente temporalmente al visitar la página.
+        </div>
+
+        <div class="pregunta">
+            <strong>¿Qué pasa si el usuario no tiene conexión a internet?</strong>
+        </div>
+        <div class="respuesta">
+            Si no hay internet, el navegador no podrá descargar la fuente desde los servidores de Google. En ese caso, recurrirá a la <strong>fuente de respaldo (fallback)</strong> que se declara en el CSS (como <code>serif</code> o <code>sans-serif</code>). El contenido de la página seguirá siendo legible, aunque se perderá la estética original del diseño.
+        </div>
+    </div>
+
+</body>
+</html>

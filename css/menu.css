@@ -1,0 +1,37 @@
+body {
+    background-color: #1a1b26;
+    color: #a9b1d6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #7aa2f7;
+    margin-bottom: 40px;
+}
+
+h2 {
+    border-bottom: 2px solid #f7768e;
+    padding-bottom: 8px;
+    margin-top: 30px;
+    color: #ffffff;
+}
+
+.plato {
+    padding: 8px;
+    font-size: 18px;
+}
+
+.vegetariano {
+    color: #9ece6a;
+}
+
+#especialidad {
+    background-color: #e0af68;
+    color: #1a1b26;
+    font-weight: bold;
+    border-radius: 4px;
+}

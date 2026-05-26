@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facundo Brun - Repartido CSS</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/logofavicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="profile-section">
+            <div class="profile-avatar"></div>
+            <div class="profile-name">Facundo Brun</div>
+            <div class="profile-role">Estudiante ISBO</div>
+        </div>
+
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#ejercicios" class="nav-item active"><i class="fa-solid fa-code"></i> Ejercicios</a></li>
+                <li><a href="#archivos-css" class="nav-item"><i class="fa-solid fa-file-code"></i> Archivos CSS</a></li>
+                <li><a href="https://github.com/facundobrun" class="nav-item"><i class="fa-solid fa-book"></i> Mi Github</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="header-banner">
+            <h1>Exploración de Módulos</h1>
+            <p>Un registro estructural de las prácticas fundamentales en CSS. Documentando el progreso a través de modelos de caja, selectores y jerarquías de estilo profesional.</p>
+        </header>
+
+        <section id="ejercicios">
+            <div class="section-title">
+                <h2>Ejercicios Recientes (HTML)</h2>
+                <span style="color: var(--text-muted); font-size: 14px;">6 Resultados</span>
+            </div>
+
+            <div class="exercise-grid">
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 1</h3>
+                    <p>Implementación de las tres formas de aplicar CSS (Inline, Interno, Externo).</p>
+                    <a href="ejercicios/ejercicio1.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 2</h3>
+                    <p>Análisis de cascada y especificidad. Jerarquía de selectores en acción.</p>
+                    <a href="ejercicios/ejercicio2.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 3</h3>
+                    <p>Práctica de selectores básicos: Etiquetas, Clases e IDs de forma semántica.</p>
+                    <a href="ejercicios/ejercicio3.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 4</h3>
+                    <p>Manejo de tipografías con Google Fonts y formatos de color (Hex, RGB).</p>
+                    <a href="ejercicios/ejercicio4.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 5</h3>
+                    <p>Cálculo avanzado de especificidad. Comprensión de puntajes de selectores.</p>
+                    <a href="ejercicios/ejercicio5.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Completado</span>
+                    <h3>Ejercicio 6</h3>
+                    <p>Profundización en el Box Model: Padding, Border, Margin y Content.</p>
+                    <a href="ejercicios/ejercicio6.html" class="btn-ver">Ver Ejercicio</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="archivos-css">
+            <div class="section-title">
+                <h2>Archivos CSS</h2>
+                <span style="color: var(--text-muted); font-size: 14px;">Directorio: /CSS</span>
+            </div>
+
+            <table class="files-table">
+                <thead>
+                    <tr>
+                        <th>Nombre del Archivo</th>
+                        <th>Tipo</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="CSS/boxmodel.css" class="file-link">boxmodel.css</a></td>
+                        <td>CSS</td>
+                        <td>Estilos para el estudio del modelo de caja.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="CSS/ejercicio1.css" class="file-link">ejercicio1.css</a></td>
+                        <td>CSS</td>
+                        <td>Hoja de estilos externa para el ejercicio inicial.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="CSS/menu.css" class="file-link">menu.css</a></td>
+                        <td>CSS</td>
+                        <td>Estilos temáticos para el menú del restaurante.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="CSS/style.css" class="file-link">style.css</a></td>
+                        <td>CSS</td>
+                        <td>Estilos globales y base del proyecto.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="CSS/tarjeta.css" class="file-link">tarjeta.css</a></td>
+                        <td>CSS</td>
+                        <td>Diseño modular para tarjetas personales.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+</body>
+</html>

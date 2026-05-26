@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6 — Box Model</title>
+    <link rel="stylesheet" href="../css/boxmodel.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Box Model</h1>
+
+        <div class="area-pruebas">
+            <div class="caja caja1">
+                Caja 1: width 200px, sin padding ni margin
+            </div>
+            
+            <div class="caja caja2">
+                Caja 2: width 200px, padding 20px, margin 15px
+            </div>
+            
+            <div class="caja caja3">
+                Caja 3: width 200px, padding 20px, border 5px, margin 15px
+            </div>
+        </div>
+
+        <div class="caja-reflexion">
+            <h2>💡 Análisis del Box Model (F12)</h2>
+            <div class="respuesta">
+                <p>Aunque a las tres cajas tienen el mismo <code>width: 200px</code>, visualmente tienen anchos totalmente distintos. ¿Por qué pasa esto?</p>
+                <ul>
+                    <li><strong>Caja 1:</strong> Mide exactamente <strong>200px</strong> de ancho total.</li>
+                    <li><strong>Caja 2:</strong> Mide <strong>240px</strong> de ancho total. Son 200px de contenido + 20px de padding izquierdo + 20px de padding derecho.</li>
+                    <li><strong>Caja 3:</strong> Mide <strong>250px</strong> de ancho total. Son 200px de contenido + 40px de padding (izq/der) + 10px de borde (izq/der).</li>
+                </ul>
+                <p><em>Apunte:</em> Es preferible usar la propiedad <code>box-sizing: border-box;</code> al inicio de nuestro CSS. Esto obliga al navegador a incluir el padding y el borde DENTRO de los 200px, evitando que las cajas crezcan y rompan el diseño.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
